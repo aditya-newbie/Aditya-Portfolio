@@ -91,7 +91,7 @@ export const PROFILE: Profile = {
   email: 'adityagupta3974@gmail.com',
   githubUrl: 'https://github.com/aditya-newbie',
   linkedinUrl: 'https://www.linkedin.com/in/aditya-gupta-b84a7044a/',
-  resumeUrl: `${import.meta.env.BASE_URL}Resume.pdf`,
+  resumeUrl: `${import.meta.env.BASE_URL}Aditya_Resume.pdf`,
 }
 
 export const PROFILE_SNAPSHOT: { label: string; value: string }[] = [
@@ -187,7 +187,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     title: 'State & Data',
     subtitle: 'Client state, server caching, browser storage, and APIs.',
     tone: 'familiar',
-    skills: ['Zustand', 'TanStack Query', 'IndexedDB', 'REST APIs'],
+    skills: ['Zustand', 'TanStack Query', 'IndexedDB', 'REST APIs Consumption'],
   },
   {
     id: 'libraries',
